@@ -19,7 +19,7 @@
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="barra">
   <a class="marca" href="#inicio">Vellmora</a>
-  <nav aria-label="Secciones"><a href="#leyenda">Leyenda</a><a href="#aventureros">Aventureros</a><a href="#bestiario">Bestiario</a><a href="#descargar">Descargar</a></nav>
+  <nav aria-label="Secciones"><a href="#leyenda">Leyenda</a><a href="#aventureros">Aventureros</a><a href="#bestiario">Bestiario</a><a href="#mascotas">Mascotas</a><a href="#retos">Retos</a><a href="#descargar">Descargar</a></nav>
 </header>
 <main id="contenido">
   <section class="portada" id="inicio">
@@ -143,6 +143,56 @@
       <h3 class="sub">Los jefes</h3>
       <p class="entrada">Se descubren al enfrentarte a ellos.</p>
       <ul class="jefes"><li><img class="px" src="img/jefe_1.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_2.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_3.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_4.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_5.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_6.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li></ul>
+    </div>
+  </section>
+
+  <section class="muro" id="mascotas">
+    <div class="ancho">
+      <h2>Mascotas</h2>
+      <p class="entrada">Cuando a un enemigo le queda poca vida, a veces se deja perdonar y se une a ti. Pasa en 1 de cada 10 combates normales, 1 de cada 30 contra élites y 1 de cada 50 contra jefes. Las mascotas se guardan entre partidas y te acompaña una a la vez.</p>
+      <p class="entrada">Perdonar a un élite te da su mascota élite: la misma habilidad y una ventaja más.</p>
+      <div class="pestanas" role="group" aria-label="Ver mascotas" hidden><button type="button" id="ver-normal" aria-pressed="true">Normales</button><button type="button" id="ver-elite" aria-pressed="false">Élite</button></div>
+      <ul class="mascotas" id="lista-mascotas">
+        <li class="mascota" data-s="rata"><img class="px" src="img/rata_0.png" width="96" height="96" alt=""><div><h3>Rata<span class="sufijo" hidden> élite</span></h3><p>Inmune a Embargo.</p><p class="elite">Élite: Encuentras pociones más seguido al ganar combates.</p></div></li>
+        <li class="mascota" data-s="murcielago"><img class="px" src="img/murcielago_0.png" width="96" height="96" alt=""><div><h3>Murciélago<span class="sufijo" hidden> élite</span></h3><p>Inmune a Cegado.</p><p class="elite">Élite: Robas 1 de vida con cada golpe.</p></div></li>
+        <li class="mascota" data-s="arana"><img class="px" src="img/arana_0.png" width="96" height="96" alt=""><div><h3>Araña<span class="sufijo" hidden> élite</span></h3><p>Inmune a Veneno.</p><p class="elite">Élite: 10% de envenenar al enemigo al golpearlo.</p></div></li>
+        <li class="mascota" data-s="serpiente"><img class="px" src="img/serpiente_0.png" width="96" height="96" alt=""><div><h3>Serpiente<span class="sufijo" hidden> élite</span></h3><p>Los estados que te ponen duran 1 turno menos.</p><p class="elite">Élite: +1 de Suerte.</p></div></li>
+        <li class="mascota" data-s="escorpion"><img class="px" src="img/escorpion_0.png" width="96" height="96" alt=""><div><h3>Escorpión<span class="sufijo" hidden> élite</span></h3><p>Devuelve 1 de daño cada vez que te golpean.</p><p class="elite">Élite: Tu primer golpe de cada combate hace +3.</p></div></li>
+        <li class="mascota" data-s="lobo"><img class="px" src="img/lobo_0.png" width="96" height="96" alt=""><div><h3>Lobo<span class="sufijo" hidden> élite</span></h3><p>Inmune a Sangrado.</p><p class="elite">Élite: +1 de Ataque.</p></div></li>
+        <li class="mascota" data-s="fantasma"><img class="px" src="img/fantasma_0.png" width="96" height="96" alt=""><div><h3>Fantasma<span class="sufijo" hidden> élite</span></h3><p>Inmune a Maldición.</p><p class="elite">Élite: +5% de esquivar.</p></div></li>
+        <li class="mascota" data-s="zombi"><img class="px" src="img/zombi_0.png" width="96" height="96" alt=""><div><h3>Zombi<span class="sufijo" hidden> élite</span></h3><p>Inmune a Putrefacción.</p><p class="elite">Élite: Curas 2 de vida al terminar cada combate.</p></div></li>
+        <li class="mascota" data-s="esqueleto"><img class="px" src="img/esqueleto_0.png" width="96" height="96" alt=""><div><h3>Esqueleto<span class="sufijo" hidden> élite</span></h3><p>Esquivar se recarga 1 turno antes.</p><p class="elite">Élite: +1 de Defensa.</p></div></li>
+        <li class="mascota" data-s="ogro"><img class="px" src="img/ogro_0.png" width="96" height="96" alt=""><div><h3>Ogro<span class="sufijo" hidden> élite</span></h3><p>Inmune a Aturdimiento.</p><p class="elite">Élite: Tus críticos hacen +2.</p></div></li>
+        <li class="mascota" data-s="golem"><img class="px" src="img/golem_0.png" width="96" height="96" alt=""><div><h3>Gólem<span class="sufijo" hidden> élite</span></h3><p>Con Guardia recibes el 30% del daño en vez del 40%.</p><p class="elite">Élite: +8 de vida máxima.</p></div></li>
+        <li class="mascota" data-s="demonio"><img class="px" src="img/demonio_0.png" width="96" height="96" alt=""><div><h3>Demonio<span class="sufijo" hidden> élite</span></h3><p>Inmune a Quemadura.</p><p class="elite">Élite: Quema al enemigo: 1 de daño por turno.</p></div></li>
+      </ul>
+      <h3 class="sub oro">Mascotas de jefe</h3>
+      <p class="entrada">Los seis jefes también se pueden perdonar, aunque casi nunca se dejan. Sus mascotas tienen habilidades únicas que solo descubrirás si lo consigues.</p>
+      <ul class="jefes oro"><li><img class="px" src="img/jefe_1.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_2.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_3.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_4.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_5.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li><li><img class="px" src="img/jefe_6.png" width="128" height="128" alt="Silueta de un jefe"><span>???</span></li></ul>
+    </div>
+  </section>
+
+  <section id="retos">
+    <div class="ancho">
+      <h2>Retos y skins</h2>
+      <p class="entrada">Cada aventurero tiene 11 skins. Unas se compran al Mercader con fragmentos de estrella, otras salen en cofres y otras hay que ganárselas: la Ceniza, muriendo 50 veces con ese aventurero; la Dorada, llegando a la cima con él; y una por cada uno de sus tres retos.</p>
+      <div class="reglas">
+        <div><h3>Reto fácil</h3><p>Llega al piso 15. Igual para todos.</p></div>
+        <div><h3>Reto medio</h3><p>Llega a la cima sin descansar en ninguna hoguera. Igual para todos.</p></div>
+      </div>
+      <h3 class="sub oro">Reto difícil</h3>
+      <p class="entrada">Uno distinto para cada aventurero. El juego guarda tu mejor marca de cada reto.</p>
+      <ul class="mascotas">
+        <li class="mascota"><img class="px" src="img/heroe_caballero.png" width="96" height="96" alt=""><div><h3>Caballero</h3><p>Llega a la cima sin perder más de la mitad de tu vida máxima en ningún combate.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_clerigo.png" width="96" height="96" alt=""><div><h3>Clérigo</h3><p>Llega a la cima curándote solo con pociones.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_mago.png" width="96" height="96" alt=""><div><h3>Mago</h3><p>Llega a la cima rematando a los 6 jefes con un golpe crítico.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_bandido.png" width="96" height="96" alt=""><div><h3>Bandido</h3><p>Junta 1500 de oro a la vez.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_vagabundo.png" width="96" height="96" alt=""><div><h3>Vagabundo</h3><p>Llega a la cima sin comprar nada en las tiendas.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_enano.png" width="96" height="96" alt=""><div><h3>Enano</h3><p>Derrota 8 Mímicos en una misma partida.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_elfo.png" width="96" height="96" alt=""><div><h3>Elfo</h3><p>Esquiva 20 ataques en una misma partida.</p></div></li>
+        <li class="mascota"><img class="px" src="img/heroe_demonio.png" width="96" height="96" alt=""><div><h3>Demonio</h3><p>Recupera 300 de vida robando en una misma partida.</p></div></li>
+      </ul>
+      <p class="entrada nota">Los retos ya cuentan. Los diseños de sus skins llegarán en próximas versiones.</p>
     </div>
   </section>
 
