@@ -77,3 +77,18 @@ if (lista) {
   $("ver-normal").addEventListener("click", () => ver(false));
   $("ver-elite").addEventListener("click", () => ver(true));
 }
+
+// Skins nuevas: una pestaña por aventurero.
+const pestSkins = document.querySelector(".pestanas.aventureros");
+if (pestSkins) {
+  document.documentElement.classList.add("js");
+  pestSkins.hidden = false;
+  const grupos = [...document.querySelectorAll(".skins-grupo")];
+  const botones = [...pestSkins.querySelectorAll("button")];
+  const verSkins = h => {
+    botones.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.h === h)));
+    grupos.forEach(g => { g.hidden = g.dataset.h !== h; });
+  };
+  botones.forEach(b => b.addEventListener("click", () => verSkins(b.dataset.h)));
+  verSkins(botones[0].dataset.h);
+}

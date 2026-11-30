@@ -115,4 +115,18 @@ footer{padding:2.5rem 1rem;text-align:center;color:var(--suave);font-size:1rem}
 
 @media (max-width:56rem){.bestias{grid-template-columns:repeat(4,1fr)}.jefes{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:30rem){.barra nav{gap:.25rem .9rem}.bestias{grid-template-columns:repeat(3,1fr);gap:.5rem}.jefes{grid-template-columns:repeat(2,1fr)}.antorcha{width:24px;height:56px}}
+/* Skins nuevas: una pestaña por aventurero (sin JS se ven todas) */
+.pestanas.aventureros{flex-wrap:wrap}
+.pestanas.aventureros button{min-width:0}
+.skins-grupo{margin-top:1.5rem}
+.skins-grupo h4{font:1.5rem var(--titulos);color:var(--oro)}
+.js .skins-grupo h4{display:none}
+.skins{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;margin-top:1rem}
+.skins li{display:flex;flex-direction:column;align-items:center;text-align:center;padding:.75rem .5rem 1rem;background:var(--panel)}
+.skins img{width:144px;height:144px;max-width:100%;height:auto}
+.skins span{font:1.2rem var(--titulos);color:var(--texto);margin-top:.25rem}
+.skins small{font-size:.95rem;color:var(--oro);margin-top:.2rem}
+.skins li.reto{box-shadow:inset 0 0 0 3px var(--oro)}
+@media (max-width:56rem){.skins{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:30rem){.skins{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
