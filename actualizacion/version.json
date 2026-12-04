@@ -6,18 +6,18 @@
    "code": 1900,
    "min_code": 1500,
    "engine": "4.7.2",
-   "sha256": "e7fb6422f83d20353bc10bd6bfc7c5d85140bdcdcad49bce9dd11058a4adf241",
+   "sha256": "5874bc67e122bf840f64ad04293800cdbed6056c738e045c19689d34c7c7ba9c",
    "url": "https://github.com/RDarkStudio/rdarkstudio.github.io/releases/download/v0.19.0/vellmora-pc-v0.19.0.pck",
-   "signature": "0o2jTDfMn2gQ/mSSW11U21S+pT+bb+rB1Mkh/nVN2bvivfrn2jwhP1kAqkZ16i+3CEvb0XR3bT9KonAKwNYYqJwQfnQYJMvcS73vYSNLxMUHYX3NUqbGmTYWGVn4OI/pUpzmLkyw5LJL2KKekZdMxVHRpG1YrvD/Mr6aIrZTXfsWasoqSnep0wtMszX8IwSzIOQpUwJHjPcgNuPhPljVs2PvNTeNyC0wUcCn9dgFqARizHjdoZ19LuGfhnwI3GyKLmhsDX69OXE8dZ+99yEjuMbad/DMT4wLsVTt2SzoUHXVfUFpRvAoygTLBczwxNaEdj3ZiQ/C8InUS1jJbon4rHTpcSoVGfHW0+oRk5Ax2Giuej0nL2PvgGHthqgSk/92CdMEQ+FIlPzQBXogpyrZZwBtYsrUPzu+gsCT/a3iFXir8DWHOPTNyf6Yb/MSSnGdgkgTFlYuXCewqRRdfnWod46D8Rtw//KU15E6CasckmYchuHQUYB/Ho6UC/swOXeA"
+   "signature": "cTINyZ5mjNkH6wysU0wMjm7WNWJGU9yCvDT+9jf5jKM1zHBoczjjiSlHREryK7eF7NOACTnsLEKJm8F3xivBuInn2qg9IzMKE7j3M5fZaFM2wHK6HqnL8q6VmegDKf+18pioJ+GJEdiAroL/KSAR7jXMhwtEN9U0Zaqn5M20lHo/Ru4Mihv3BYmNbDLl53oaBpSqFBPuNWM0u3+5/EhlQE3iivZVdch4eRzTsb9haBp9AAORWTRTKDyjTUYkxntME0ui5YuLEa18mUaf31bzd7ssz/9zwudOgdg7GJ5LlCy1jylSHP0tLqTjWHKTiKV2QrHRJ+WEk/TmwETXASnAUwGUOaAbEqHEosv63BO7BpbrvMf+h/IP0lHwalPdd0QzJajRaJogu0bLRsKXynWMvnwS+Q56uEtKevsNXEd4MYVjndYHLjiDfYTzG1+RbxdL5K8LlFmHaQ2gfX+JpCsTy3AjaI0j7GeqcTNmmVCGH5qc/HxJO1eox8ftjYyOoFRh"
   },
   "android": {
    "platform": "android",
    "code": 1900,
    "min_code": 1500,
    "engine": "4.7.2",
-   "sha256": "e7fb6422f83d20353bc10bd6bfc7c5d85140bdcdcad49bce9dd11058a4adf241",
+   "sha256": "5874bc67e122bf840f64ad04293800cdbed6056c738e045c19689d34c7c7ba9c",
    "url": "https://github.com/RDarkStudio/rdarkstudio.github.io/releases/download/v0.19.0/vellmora-android-v0.19.0.pck",
-   "signature": "eIvILEbqS7unZdc43H70JY1eMfYIb1rxEe7PGVwbC0YuKZO4xN6owsieQjx6R7gykvO0gif4BEsmpyixTfj/SnsjEWOENKhd8vDmjuM8EG26B1BkxpsmwnTsb4yoLmMITuMxBDoJXiT19JiFYOaA7mf4oFRayD2p3AM2az9QqkS+WaEmcUgs43jHCK+0CP+0ldte7H4BNqbSLfGEXf5vnVL0lMhdcv2Csrum7eev4Vw/4sNu1m4QDysLXGFQRgjZYQ1maqmLPnhIhFZ2Yi5RbjH8kiBUy/6JdUWLWXHRRjCjsxa0bzy03m91uWKK+XjQPoGYNmBJhVVc3mgAdzX7DThGFPjXUqueZxL3PqslGmB2CZWG4KEXtIq2qr3LoL2hyBR7OjdaYpb0QPU++VfOsudLslFnnnSB/vEyJyxd1VP0iFJlfiEwAPVqi99ylAO1EEgWgOt4Fk1yDj4CxgjIHJt0TOmrWgtyU2EnKLpT5nFrPd2FYM/y9T7p87mnuh25"
+   "signature": "eCyCTKzi/+ymI/G7A78iS0WXFaqdqk9A3KNDXoozMv8QqJVcXwf8t7EaiGfurI8XI4MLDEzrcJrtMx3N2T5+29cnn8A8/4q+guej1a9EYiSNQma3SA27HaPm1rfvERRs4UEbXHGAo7pXmHvrz6aCSBp1IGCB8ZBLZB0oWoQjAaTK8Nx0hr3bZ4d9qBYjFCGhcWhyqZIN/pofyWmSVBVYl2Kmyize6YGtHN0w4WvxyIYG4tsAX3brMhjrhFZo/6o5jXifb+R8uEUQKhtAcEJuTIdK6LBYJIobH+Id4yYTwla18X06GLeQ6cYmw1W1mArRpGI7wk+xWvGKaoV1Cns2EChw8SUACUwzgxsrfruatk3v3c2tarZEdR1pMVkaRHxPJg5IOc/M9fiiToWJnab66Q7FGfwmycNzg3S2jsHF9x5EEQKARBXz5gld1pUXpccsQEMqHcIgO5q1Rn+5WKZ+RHbQ1hi0oAJFLaT8ljJYHnuXjwXOAqcHnuZX4W7PTO5A"
   }
  }
 }
