@@ -26,7 +26,8 @@ section{padding:clamp(3rem,8vw,6rem) max(1rem,env(safe-area-inset-left))}
 .muro{background:linear-gradient(#120e0bcc,#120e0b99),url(img/muro.png) 0 0/96px}
 
 .barra{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem 1.5rem;padding:.6rem 1rem;background:var(--fondo);border-bottom:3px solid var(--linea)}
-.marca{font:1.5rem var(--titulos);text-decoration:none}
+.marca{font:1.5rem var(--titulos);text-decoration:none;display:inline-flex;align-items:center;gap:.5rem}
+.marca img{width:32px;height:32px;border-radius:6px}
 .barra nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
 .barra nav a{color:var(--texto);text-decoration:none;padding:.25rem 0;font-size:1rem}
 .barra nav a:hover{color:var(--oro)}
@@ -130,3 +131,9 @@ footer{padding:2.5rem 1rem;text-align:center;color:var(--suave);font-size:1rem}
 @media (max-width:56rem){.skins{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:30rem){.skins{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* logo gótico del juego (pixel art): escala entera para que no se deforme */
+h1 .logo{display:block;width:324px;height:auto;image-rendering:pixelated;filter:drop-shadow(0 4px 0 #2a1605) drop-shadow(0 0 24px #f0b43c55)}
+@media (min-width:640px){h1 .logo{width:432px}}
+@media (min-width:900px){h1 .logo{width:540px}}
+@media (max-width:380px){h1 .logo{width:216px}}
