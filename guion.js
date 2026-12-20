@@ -60,7 +60,7 @@ bestias.forEach(b => b.addEventListener("click", async () => {
   delete b.dataset.activa;
 }));
 
-// Mascotas: ver las normales o sus versiones élite (tinte violeta y aura, como en el juego).
+// Mascotas: ver las normales o sus versiones élite (con su aura, como en el juego).
 const lista = $("lista-mascotas");
 if (lista) {
   const pest = lista.previousElementSibling;
@@ -70,7 +70,7 @@ if (lista) {
     $("ver-elite").setAttribute("aria-pressed", String(elite));
     lista.classList.toggle("ver-elite", elite);
     lista.querySelectorAll(".mascota").forEach(m => {
-      m.querySelector("img").src = `img/${m.dataset.s}_${elite ? "elite" : "0"}.png`;
+      m.querySelector("img").src = `img/mascota_${m.dataset.s}${elite ? "_elite" : ""}.png`;
       m.querySelector(".sufijo").hidden = !elite;
     });
   };
