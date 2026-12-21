@@ -1,23 +1,23 @@
 {
- "name": "0.20.3",
+ "name": "0.20.4",
  "files": {
   "pc": {
    "platform": "pc",
-   "code": 2003,
+   "code": 2004,
    "min_code": 1500,
    "engine": "4.7.2",
-   "sha256": "56da7970476428324f701059bdcc159b833c7b98e6b69bfba0f4abb988008cc1",
-   "url": "https://github.com/RDarkStudio/rdarkstudio.github.io/releases/download/v0.20.3/vellmora-pc-v0.20.3.pck",
-   "signature": "AS4qkIVd/XF9XtsujEB2NqGEWMPrRLse07oUXvlQQxPo3sIP9ALexkNQjL+rZGDD9nSR2wn5dPyTReWUTgz3iD6BQ7iMvcBB738J+AG7X3FmwwF9mDoE8JoTdCp0E0Gr9nP5aZwHx0RhoAbFZVUMwrtZDCnvGY7GR+dQJ33mSaJ6gUMCttzfvoUMtUAcOEA+281TTMiman98VgYzp2obJhzr5MAUrY74oLH0G2D/DkSLq7Govpxo7D5ZCyUlcdKmfZDRIlsiV/dDJgOWlVP6Xz7+Me2nlcmBoKEgRnvVzcY0Va6q/W9gvO1si/8Ppo4T1t97rhbr+2JlQ4vtI0W5VPKPJoHdvXtuv0i2aUojUBnAWIYMALbVYE1Ma6WoZ/DwCTNryccC5Kgn+myttCNyWBAtBy7oDWnYeKVLNXGkpN5oQRZqGxEpss+ni3uIFML2OCdFO7+kQDzZWfkQXGAi0GpiWEMvVq6dZ4qtD6j0L4e7cb0rLnrQ97TT+84efSue"
+   "sha256": "f3cbbc46f620acdfb0bcae8e15e91a7d6565c77733f2a54f7ceed6748020fdec",
+   "url": "https://github.com/RDarkStudio/rdarkstudio.github.io/releases/download/v0.20.4/vellmora-pc-v0.20.4.pck",
+   "signature": "Xlh7ndr5XYwXhPE4qYuM3n0gifs+XsgAl5F4AQ1vtCS2b1Fin5APKujfKumI2jsVNqUU++AeyrAxX9NkKnBTRmPKPfN5Ovx+3NpDGshZMeNCal10hrgkAiZUZCtkvo+i3YLiK4o8TyMIT7vdcmbWQIQO5hAfT491cguN+g4GFcsSno7ALdKfvX7voETbi+n08LTJP5ww8JDdEX5STosIXxzaW3W5a3DcF/9yr5ViRddjkJJWoj+8QkyR2jC7U+R2DBLzrrETUkli/a9GFgTbMsaYi/G0+IroajmGMOHWR445kblobrDlDeVwjzUYZNbcz1PZN+IBrab5RhBfA4iTt85TDC6M4hLcQEYwNoSLXyZIPsCrknJvqvQTEU8gXVCWaNaqMvQfxcgaVWnee4A17hHygaLkBxHrIv/91khHLieEA+9CUqB5TnUKch1CNHVnpS0rJyA9BA4PhQ5/KAoz6Cb8gX23aoGTViQxmWZvZ/z8gp9ugzXY6ud0Ehxs2wmU"
   },
   "android": {
    "platform": "android",
-   "code": 2003,
+   "code": 2004,
    "min_code": 1500,
    "engine": "4.7.2",
-   "sha256": "56da7970476428324f701059bdcc159b833c7b98e6b69bfba0f4abb988008cc1",
-   "url": "https://github.com/RDarkStudio/rdarkstudio.github.io/releases/download/v0.20.3/vellmora-android-v0.20.3.pck",
-   "signature": "qo/2EnOcusXGNTyVuQwTcYRvKr0HjV7ASMzwAtxbS7WE4R+vLiBetjYam0mvSYGZMs8fq4pfCULj1rp7GMPNbQ57XBUmjwprNk+jtWY/TLYybFUlDY4Axb+fkihme/BaY8tVLIRv3rlyGZ6LzzC7tNBAlxDL+b+UpfNPx/z6A1n7jPlsggX0CNdSTQBAn6At8BkoxBGmD/3mA2QkWXv5i9osltFov64K/UY3m44rXlwluPl9x/bhH3ItD8LPjocKoaQ52d98yemHZZ5IheQBA0AZzmeKG9vLxaFo67iPzHng7CNULVqazwkutq7tKr0J9E1tYQxybbxXtdBwP0i4NldTZv25WUFDGsXWyJYMDPirEKOniibsS3+HWM5Dq+rKnx+61k7igls/NrQOr+sVzRBWspeu++5W2FhD9X1q3T5pFgfuXheb5cv7MOuAU1kBBULQmPVcvyCY020AIiIb2HbgnbULMUhddT0jvUOAi0ztWb9q9w716XRAfDLDzx8c"
+   "sha256": "f3cbbc46f620acdfb0bcae8e15e91a7d6565c77733f2a54f7ceed6748020fdec",
+   "url": "https://github.com/RDarkStudio/rdarkstudio.github.io/releases/download/v0.20.4/vellmora-android-v0.20.4.pck",
+   "signature": "xThihBa8DdvGv82L5U9XDKFOoe0RzRrVTbujk28kt5gv6atuPFvyuUg/2JmumYRAAoJ5JwXoq7G/gHSDrp3YcZDNxLqHSTCrYW/LFttpLdIHJsZoUjXInf3yWHxX5AbjzdwYtO8hHWvGbdmBz1pnZgUe7A8fnMCgdtYhR39ZaFJIhkVO/37Ks/MXn1ydRGB1uilh7tvH5JMK9ppQoHoXCSD4NFcWOs14rnoc6/HJ997esql2ffgx+BqZwjJm+0/1EDEX4DeiOei/OA3jtvFckdKLc4wkXI/OYPm9NO0HqTs09YcP3IDVsInmcyLOuZFl2IM4FXfpsyygE3lsagr/8o7sHLUueakbxwyXOmZp34qK5DeMENhE9iX9FRzMf+04Wqh7t43DFmNfcXyJGa6puDFwJgf5EfeEG3zDQ05+0a8cg+BxoD22OVKMVNWVswFFYz1sLd7mCfFsuVXAnQXNHp3I5oVFHb2Axj93FONgVDeyzVkZ13i1tk2EOh7nbzuY"
   }
  }
 }
